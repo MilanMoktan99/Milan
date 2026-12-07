@@ -18,21 +18,22 @@ const script = Allura({
 
 const SITE_URL = "https://milanmoktan99.com.np";
 const DESCRIPTION =
-  "Milan Moktan is a UI/UX designer and web developer based in Kathmandu, Nepal, designing in Figma and building with Next.js and React.";
+  "Milan Moktan is a Product designer and web developer based in Kathmandu, Nepal, designing in Figma and building with Next.js and React.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Milan Moktan — UI/UX Designer & Web Developer",
+    default: "Milan Moktan — Product Designer & Web Developer",
     template: "%s — Milan Moktan",
   },
   description: DESCRIPTION,
   keywords: [
     "Milan Moktan",
-    "UI/UX designer Nepal",
-    "web developer Kathmandu",
-    "Figma designer",
+    "Product Designer Nepal",
+    "Web Developer Kathmandu",
+    "UX Designer",
     "Next.js developer",
+    "Visual Designer"
   ],
   authors: [{ name: "Milan Moktan", url: SITE_URL }],
   creator: "Milan Moktan",
@@ -41,13 +42,13 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: "Milan Moktan",
-    title: "Milan Moktan — UI/UX Designer & Web Developer",
+    title: "Milan Moktan — Product Designer & Web Developer",
     description: DESCRIPTION,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Milan Moktan — UI/UX Designer & Web Developer",
+    title: "Milan Moktan — Product Designer & Web Developer",
     description: DESCRIPTION,
   },
   robots: {
@@ -62,13 +63,13 @@ const personSchema = {
   "@type": "Person",
   name: "Milan Moktan",
   url: SITE_URL,
-  jobTitle: "UI/UX Designer & Web Developer",
+  jobTitle: "Product Designer & Web Developer",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Kathmandu",
     addressCountry: "NP",
   },
-  knowsAbout: ["UI/UX Design", "Web Development", "Figma", "Next.js", "React"],
+  knowsAbout: ["Product Design", "Visual Design", "UX Design", "Web Development", "Figma", "Next.js", "React", "Canva", "Brand"],
 };
 
 const preferenceScript = `(function(){try{var d=document.documentElement,ids=${JSON.stringify(
